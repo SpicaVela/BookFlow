@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru" id="top">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#142622">
+<meta name="description" content="BookFlow: Telegram-бот записи в барбершоп. Портфолио разработки: видео, реальные экраны и защита расписания от двойной записи.">
+<title>BookFlow · Запись в барбершоп в Telegram</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="gallery.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="wrap mast"><a class="brand" href="#top" aria-label="BookFlow, начало"><img src="mark.svg" width="32" height="32" alt="">BookFlow</a><nav aria-label="Разделы"><a href="#demo">Видео</a><a href="#screens">Экраны</a><a href="#engineering">Разработка</a></nav></header>
+<main id="main">
+<section class="wrap hero" aria-labelledby="title">
+<div class="hero-copy"><p class="eyebrow"><span class="rule"></span>Портфолио / Backend</p>
+<h1 id="title">BookFlow<span>.</span></h1>
+<p class="subtitle">Запись в барбершоп<br>прямо в Telegram.</p>
+<p class="intro">Клиент видит цену, выбирает мастера и свободное время. Мастер и администратор работают с той же записью в своих кабинетах.</p>
+<div class="actions"><a class="primary" href="#demo"><span aria-hidden="true">▶</span> Смотреть демо</a><a class="ink-link" href="#engineering">Как устроено <span aria-hidden="true">↘</span></a></div>
+<p class="fineprint">Самостоятельный проект. Барбершоп и данные вымышлены.</p>
+</div>
+<figure class="specimen"><div class="spec-head"><span>Карточка специалиста</span><span>BF / 02</span></div>
+<div class="portrait"><img src="specialist.png" width="501" height="786" alt="Портрет мастера из демонстрационной карточки Telegram"></div>
+<figcaption><div><span class="micro">Мастер</span><strong>Тимур</strong></div><div class="spec-price"><span>Стрижка и борода</span><b>90 мин <i>/</i> 1 700 ₽</b></div></figcaption></figure>
+</section>
+<div class="roleband"><div class="wrap rolegrid"><div><span>01 / Клиент</span><p>Запись, перенос и отмена визита</p></div><div><span>02 / Специалист</span><p>Свой график, визиты и неявки</p></div><div><span>03 / Администратор</span><p>Услуги, расписание и отчёты</p></div></div></div>
+<section class="film" id="demo" aria-labelledby="demo-title"><div class="wrap filmgrid">
+<div class="section-copy"><p class="eyebrow">01 / Демонстрация</p><h2 id="demo-title">Один визит<br><em>в кадре.</em></h2>
+<p>От меню услуг до выбора времени. В финале показываем, что видит администратор по другую сторону записи.</p><a class="text-link light" href="bookflow-demo.mp4" download>Скачать видео <span aria-hidden="true">↓</span></a></div>
+<div class="player"><video controls playsinline preload="metadata" poster="bookflow-poster.jpg" width="1920" height="1080" aria-label="Демонстрация интерфейса BookFlow: услуги, мастер, календарь и раздел администратора"><source src="bookflow-demo.mp4" type="video/mp4">Видео можно <a href="bookflow-demo.mp4">скачать в MP4</a>.</video><p><span>BOOKFLOW / DEMO FILM</span><span>Реальные экраны бота</span></p></div>
+</div></section>
+<section class="wrap gallery-section" id="screens" aria-labelledby="screens-title">
+<div class="section-top"><div><p class="eyebrow">02 / Интерфейс</p><h2 id="screens-title">Маршрут записи<span>.</span></h2></div><p>Пять экранов из Telegram. Выбери шаг, чтобы рассмотреть детали.</p></div>
+<div class="gallery">
+<div class="tabs" aria-label="Экраны BookFlow">
+<a href="#screen-services" id="tab-services"><small>01</small><span>Каталог услуг</span><b aria-hidden="true">↗</b></a>
+<a href="#screen-specialist" id="tab-specialist"><small>02</small><span>Карточка мастера</span><b aria-hidden="true">↗</b></a>
+<a href="#screen-calendar" id="tab-calendar"><small>03</small><span>Свободные даты</span><b aria-hidden="true">↗</b></a>
+<a href="#screen-slots" id="tab-slots"><small>04</small><span>Время визита</span><b aria-hidden="true">↗</b></a>
+<a href="#screen-admin" id="tab-admin"><small>05</small><span>Работа администратора</span><b aria-hidden="true">↗</b></a>
+</div>
+<div class="panels">
+<figure class="screen" id="screen-services"><div class="screen-mat"><img src="services.png" width="317" height="308" alt="Шесть услуг с ценами, от укладки за 500 ₽ до стрижки с оформлением бороды за 1 700 ₽"></div><figcaption><p>Цена видна сразу: мужская стрижка стоит 1 200 ₽, оформление бороды 700 ₽.</p><a href="services.png" target="_blank" rel="noopener">Оригинал ↗</a></figcaption></figure>
+<figure class="screen" id="screen-specialist"><div class="screen-mat"><img src="specialist.png" width="501" height="786" alt="Карточка Тимура: портрет, опыт, длительность услуги и кнопка выбора ближайшего времени"></div><figcaption><p>Портрет, специализация, стоимость и длительность на одном экране. Можно взять ближайшее время или выбрать дату самому.</p><a href="specialist.png" target="_blank" rel="noopener">Оригинал ↗</a></figcaption></figure>
+<figure class="screen" id="screen-calendar"><div class="screen-mat"><img src="calendar.png" width="503" height="401" alt="Календарь на декабрь со свободными датами и переходом в лист ожидания"></div><figcaption><p>В календаре выделены доступные даты. Если подходящей нет, можно перейти в лист ожидания.</p><a href="calendar.png" target="_blank" rel="noopener">Оригинал ↗</a></figcaption></figure>
+<figure class="screen" id="screen-slots"><div class="screen-mat"><img src="slots.png" width="507" height="279" alt="Доступные варианты начала визита с шагом в 15 минут"></div><figcaption><p>Бот показывает доступное время начала с учётом длительности услуги, графика и занятых интервалов.</p><a href="slots.png" target="_blank" rel="noopener">Оригинал ↗</a></figcaption></figure>
+<figure class="screen" id="screen-admin"><div class="screen-mat"><img src="admin.png" width="355" height="307" alt="Раздел администратора: записи, клиенты, услуги, специалисты, расписание, статистика и экспорт"></div><figcaption><p>Сводка за день и управление салоном в том же чате: записи, сотрудники, расписание и экспорт данных.</p><a href="admin.png" target="_blank" rel="noopener">Оригинал ↗</a></figcaption></figure>
+</div></div></section>
+<section id="engineering" class="engineering"><div class="wrap">
+<p class="eyebrow">03 / Инженерные решения</p>
+<h2>Когда двое выбирают<br><em>одно время.</em></h2>
+<p class="eng-lead">Кнопка в чате может устареть, пока клиент принимает решение. Поэтому последнее слово о свободном интервале остаётся за базой.</p>
+<div class="enggrid"><article><div class="num">01 / Конкурентность</div><h3>Один мастер, один визит</h3><p>Ограничение <code>EXCLUDE USING gist</code> в PostgreSQL запрещает пересечение подтверждённых визитов у одного мастера. Оно действует, даже если два запроса пришли одновременно.</p></article>
+<article><div class="num">02 / Транзакции</div><h3>Перенос без потери места</h3><p>Время меняется в одной транзакции. Если новый интервал заняли, перенос не состоится, а исходная запись останется у клиента.</p></article>
+<article><div class="num">03 / История</div><h3>Цена не меняется задним числом</h3><p>Запись хранит согласованные название услуги, цену и длительность. Обновление прайса не переписывает условия уже оформленного визита.</p></article></div>
+<div class="stack"><span class="micro">Стек проекта</span><p>Python 3.12 · aiogram 3 · PostgreSQL · SQLAlchemy 2 · Redis · Alembic · APScheduler · Docker Compose</p></div>
+</div></section>
+</main><footer class="wrap"><a class="brand" href="#top"><img src="mark.svg" width="30" height="30" alt="">BookFlow</a><span>Портфолио разработки / Telegram</span><a class="text-link" href="#top">Наверх ↑</a></footer>
+</body></html>
